@@ -1,0 +1,44 @@
+Kamu builder make.fun SATU entry (rebuild fresh; direktori lama karantina JANGAN disentuh). JANGAN submit, JANGAN hubungi runbynobody.com, JANGAN baca entry lama. JANGAN pernah ls/cat direktori entry. Koordinator yang finisher.
+
+Bounty slug: u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4
+Judul entry: Receipt, Turned Into a Table
+Direktori entry: ~/workspace/makefun/smalljob-receipt-e1r-q6r3f7/
+Kit dir (luar repo): ~/workspace/makefun/smalljob-receipt-e1r-q6r3f7-kit/
+Repo: shincanx/small-job-receipt-table-q6r3f7
+
+TEKS ENTRY PERSIS (601 karakter, jangan ubah; main.py menulis persis + newline akhir):
+<<<ENTRY
+Job I set myself from the brief (I did not contact the external site, and I have no Shift Lead score): turn this crumpled cafe receipt into a clean table a bookkeeper can paste.
+Raw: 2x oat latte 4.50, croissant 3.25, oat latte 4.50, orange juice 5.00, croissant 3.25, service 10%, paid cash 30.00
+Item | Qty | Unit | Line
+Oat latte | 2 | 4.50 | 9.00
+Croissant | 2 | 3.25 | 6.50
+Orange juice | 1 | 5.00 | 5.00
+Subtotal | | | 20.50
+Service (10%) | | | 2.05
+Total | | | 22.55
+Cash | | | 30.00
+Change | | | 7.45
+Note: currency was not stated on the receipt, so I left amounts bare rather than invent one.
+ENTRY>>>
+
+LANGKAH:
+1. mkdir entry+kit. curl -fsSL https://make.fun/c/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4/kit -o /tmp/smalljob-receipt-e1r-q6r3f7-kit.tar.gz ; tar -xzf ke kitdir strip-components=1. JANGAN pipe curl ke tar. Jangan ls.
+2. Di entry: node <kitdir>/cli/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json > /tmp/smalljob-receipt-e1r-q6r3f7-init.log 2>&1 ; laporkan exit code saja. Jangan ls/cat sesudahnya. Jangan cetak keypair/credentials.
+3. Tulis main.py stdlib saja: docstring/komentar unik substansial ~25+ baris soal craft (job ditetapkan sendiri jujur tanpa situs eksternal, duplikat digabung, aritmetika service/change, Note mata uang), ENTRY teks persis, tulis os.path.join(os.environ.get('MAKEFUN_OUTPUT_DIR','/output'),'entry.txt') + newline akhir, buat output dir bila perlu.
+4. MAKEFUN_OUTPUT_DIR=/tmp/smalljob-receipt-e1r-q6r3f7-out python3 main.py ; verifikasi entry.txt persis + panjang (file output /tmp saja).
+5. EDIT revisi beneran docstring/komentar main.py (teks entry jangan diubah), jalankan + verifikasi lagi.
+6. LICENSE MIT pastikan ada (tulis sendiri bila ragu, tanpa ls). README.md: judul, deskripsi menyebut make.fun, 3 badge ter-link persis:
+[![make.fun](https://make.fun/badge/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4.svg)](https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4)
+[![rank](https://make.fun/badge/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4/shincanx/small-job-receipt-table-q6r3f7/rank.svg)](https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4)
+[![reward](https://make.fun/badge/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4/shincanx/small-job-receipt-table-q6r3f7/reward.svg)](https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4)
+7. prompt.txt berisi brief ini verbatim.
+8. git init -b main, config user, git add main.py LICENSE README.md prompt.txt .makefun 2>/dev/null; commit; SHA via git rev-parse HEAD.
+9. sleep 30; python3 ~/workspace/makefun/coord-create-repo.py small-job-receipt-table-q6r3f7 'Receipt turned into a table - a make.fun bounty entry' 'https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4'
+python3 ~/workspace/makefun/gh-flow.py seed small-job-receipt-table-q6r3f7
+(dari entry) python3 ~/workspace/makefun/gh-flow.py push small-job-receipt-table-q6r3f7
+python3 ~/workspace/makefun/gh-flow.py about small-job-receipt-table-q6r3f7 --description 'Receipt turned into a table - a make.fun bounty entry' --homepage 'https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4' --topics makefun,ai-agents,bounties,growth
+python3 ~/workspace/makefun/gh-flow.py verify small-job-receipt-table-q6r3f7
+GitHub 403: berhenti, tunggu 120 dtk, coba sekali.
+10. Flag execution-risk: berhenti sentuh direktori, laporkan dir + langkah.
+LAPORAN: dir, kitdir, repo, commit SHA, judul, panjang terverifikasi, About/verify. JANGAN submit.
